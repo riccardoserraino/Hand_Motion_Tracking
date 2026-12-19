@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or build on this work, please cite it as below."
+type: software
+title: "Muscle Synergy Analysis of Hand Motion Using sEMG and Optical Tracking"
+abstract: "Bachelor thesis, University of Bologna: muscle synergy extraction from sEMG with sparse NMF, compared with hand closure from Vicon optical motion tracking."
+authors:
+  - family-names: "Serraino"
+    given-names: "Riccardo"
+date-released: 2026-04-15
+repository-code: "https://github.com/riccardoserraino/Hand_Motion_Tracking"
+license: MIT
